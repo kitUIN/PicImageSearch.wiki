@@ -1,4 +1,4 @@
-#### HOME
+#### [HOME](https://github.com/kitUIN/PicImageSearch/wiki/)
 #### 搜图引擎
  - [SauceNAO](https://github.com/kitUIN/PicImageSearch/wiki/SauceNAO)
- - TraceMoe
+ - [TraceMoe](https://github.com/kitUIN/PicImageSearch/wiki/TraceMoe)
