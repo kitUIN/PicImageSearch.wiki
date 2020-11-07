@@ -18,7 +18,7 @@ logger.info(res.raw[0].author)    # CeNanGam
 logger.info(res.raw[0].pixiv_id)  # 77702503
 logger.info(res.raw[0].member_id) # 4089680
 ```
-输出数据类型详下面的表格
+输出数据类型详下面的表格  
 ###SauceNAO主类说明
 ```
 saucenao = SauceNAO(
@@ -44,7 +44,7 @@ PS：可以去看看源代码
 |.results_requested|待补充|int|
 |.search_depth|搜索所涉及的数据库数量|str|
 |.minimum_similarity|最小相似度|float|
-|.results_returned|待补充|int|
+|.results_returned||int|
 |.raw|结果返回值（具体见下表）|list|
 - `res.raw` 存储了所有的返回结果  
 -  例如`res.raw[0]`内存放了第一条搜索结果  
