@@ -3,7 +3,13 @@
 ```
 from loguru import logger
 from PicImageSeach.saucenao import SauceNAO
-saucenao = SauceNAO()
+_REQUESTS_KWARGS = {
+    # 'proxies': {
+    #     'https': 'http://127.0.0.1:10809',
+    # }
+    #如果需要代理
+}
+saucenao = SauceNAO(**_REQUESTS_KWARGS)
 res = saucenao.search('https://cdn.jsdelivr.net/gh/laosepi/setu/pics_original/77702503_p0.jpg')
 #res = saucenao.search(r'C:/kitUIN/img/tinted-good.jpg')搜索本地图片
 logger.info(res.origin)           # 原始数据
@@ -34,6 +40,7 @@ saucenao = SauceNAO(
                  dbmaski = None,    # (int)用于选择要禁用的特定索引的掩码 默认=None
                  db = 999,          # (int)搜索特定的索引号或全部索引 默认=999
                                     # 索引见https://saucenao.com/tools/examples/api/index_details.txt
+                 **requests_kwargs  # 代理设置
 )
 ```
 ## 数据返回值列表
